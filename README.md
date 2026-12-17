@@ -55,9 +55,9 @@ A full-stack web application for uploading, organizing, and sharing files with p
 |:---:|:---:|
 | ![Create account page](screenshots/one.png) | ![Login page](screenshots/two.png) |
 | **Dashboard** | **Folders** |
-| ![Dashboard](screenshots/three.png) | ![Folder management](screenshots/five.png) |
+| ![Dashboard](screenshots/three.png) | ![Folder management](screenshots/fivee.png) |
 | **File Sharing** | |
-| ![File sharing](screenshots/four.png) | |
+| ![File sharing](screenshots/fourr.png) | |
 
 ## Tech Stack
 
