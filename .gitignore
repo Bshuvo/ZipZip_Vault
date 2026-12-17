@@ -1,0 +1,42 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded documents and private storage
+server/storage/
+server/test/.storage/
+
+# Test output
+e2e/test-results/
+e2e/playwright-report/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+scripts
+
+LICENSE
+
+README.md
+render.yaml
+
+docs/
+e2e/

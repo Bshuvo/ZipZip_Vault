@@ -1,0 +1,21 @@
+{
+  "name": "zipzip",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Private Google-Drive-style document vault: React + Express + PostgreSQL + Prisma + Better Auth",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "db:up": "docker compose up -d db",
+    "db:down": "docker compose down",
+    "db:migrate": "npm --prefix server run prisma:deploy",
+    "dev": "concurrently -n api,web -c blue,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "start": "npm --prefix server run prisma:deploy && npm --prefix server run start",
+    "test": "npm --prefix server test",
+    "test:e2e": "npm --prefix e2e test",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
